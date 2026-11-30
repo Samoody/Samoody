@@ -94,6 +94,9 @@
 | API Caixa Eletrônico | Python |
 | Gerador de Relatórios Automáticos | Python |
 | Portfólio Web | HTML • CSS • JavaScript |
+| [📚 Biblioteca Élfica (Web)](https://github.com/Samoody/Biblioteca_projeto) | HTML • CSS • JavaScript |
+| [📚 Biblioteca Comunitária (Java POO)](https://github.com/Samoody/Biblioteca_comunitaria) | Java • POO • Terminal |
+| [🎬 Cinema Élfico](https://github.com/Samoody/Cinema) | JavaScript |
 
 ---
 
