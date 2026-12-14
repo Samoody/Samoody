@@ -223,7 +223,7 @@
 <div align="center">
 
 <img height="165em" alt="GitHub Stats" src="https://helio-github-stats.vercel.app/api?username=samoody&show_icons=true&theme=dark&locale=pt-br&rank_icon=percentile"/>
-<img height="165em" alt="GitHub Streak" src="https://streak-stats.demolab.com?user=samoody&theme=dark&locale=pt_BR"/>
+<img height="165em" alt="GitHub Streak" src="https://streak-stats.demolab.com?user=samoody&theme=dark&locale=pt_BR&v=2"/>"/>
 
 </div>
 
