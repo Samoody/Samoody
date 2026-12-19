@@ -220,12 +220,15 @@
 
 ## 📊 GitHub Stats
 
+## 📊 GitHub Stats
+
 <div align="center">
 
-<img height="165em" alt="GitHub Stats" src="https://helio-github-stats.vercel.app/api?username=samoody&show_icons=true&theme=dark&locale=pt-br&rank_icon=percentile"/>
-<img height="165em" alt="GitHub Streak" src="https://streak-stats.demolab.com?user=samoody&theme=dark&locale=pt_BR&v=2"/>"/>
+<img height="165em" alt="GitHub Stats" src="https://vercel.app"/>
+<img height="165em" alt="GitHub Streak" src="https://demolab.com"/>
 
 </div>
+
 
 <!-- Backup, se a instância acima cair: use esta linha no lugar do card de Stats -->
 <!-- <img height="165em" alt="GitHub Stats" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=samoody&theme=github_dark"/> -->
