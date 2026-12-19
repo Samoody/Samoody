@@ -220,14 +220,15 @@
 
 ## 📊 GitHub Stats
 
-## 📊 GitHub Stats
-
 <div align="center">
 
-<img height="165em" alt="GitHub Stats" src="https://vercel.app"/>
-<img height="165em" alt="GitHub Streak" src="https://demolab.com"/>
+<img height="165em" alt="GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=Samoody&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
+<img height="165em" alt="GitHub Streak" src="https://streak-stats.demolab.com/?user=Samoody&theme=tokyonight"/>
 
 </div>
+
+<!-- Backup, se a instância acima cair: use esta linha no lugar do card de Stats -->
+<!-- <img height="165em" alt="GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=Samoody&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/> -->
 
 
 <!-- Backup, se a instância acima cair: use esta linha no lugar do card de Stats -->
